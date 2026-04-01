@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Furniture Service</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+/* Header */
+.header {
+    background: #222;
+    color: white;
+    padding: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Slider */
+.slider {
+    width: 90%;
+    height: 200px;
+    margin: 20px auto;
+    overflow: hidden;
+    position: relative;
+    border-radius: 10px;
+}
+
+.slides {
+    display: flex;
+    width: 400%;
+    animation: slide 12s infinite;
+}
+
+.slides img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+@keyframes slide {
+    0% {margin-left: 0;}
+    25% {margin-left: -100%;}
+    50% {margin-left: -200%;}
+    75% {margin-left: -300%;}
+    100% {margin-left: 0;}
+}
+
+/* Content */
+.content {
+    padding: 20px;
+    font-size: 16px;
+}
+
+/* WhatsApp Button */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    animation: bounce 1.5s infinite;
+}
+
+/* Animation */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<div class="header">
+    পুরনো ফার্নিচার নতুন করে দেওয়া হয়
+</div>
+
+<!-- Image Slider -->
+<div class="slider">
+    <div class="slides">
+        <img src="https://via.placeholder.com/400x200?text=Furniture+1">
+        <img src="https://via.placeholder.com/400x200?text=Furniture+2">
+        <img src="https://via.placeholder.com/400x200?text=Furniture+3">
+        <img src="https://via.placeholder.com/400x200?text=Furniture+4">
+    </div>
+</div>
+
+<!-- Content -->
+<div class="content">
+    <h3>আমরা কীভাবে কাজ করি?</h3>
+    <p>
+        আমরা পুরনো ফার্নিচার প্রথমে ভালোভাবে পরিষ্কার করি, 
+        তারপর প্রয়োজন অনুযায়ী রিপেয়ার করি। এরপর উন্নত মানের পলিশ ব্যবহার করে 
+        ফার্নিচারকে একদম নতুনের মতো চকচকে করে তুলি।
+    </p>
+</div>
+
+<!-- WhatsApp Button -->
+<a class="whatsapp" href="https://wa.me/8801XXXXXXXXX" target="_blank">
+    WhatsApp করুন
+</a>
+
+</body>
+</html>
